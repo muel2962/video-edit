@@ -1,0 +1,29 @@
+#templates/track.html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>AI 객체 추적</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Video Toolkit</a>
+    </div>
+    <div class="container">
+        <div class="tool-header">
+            <h1>AI 객체 추적</h1>
+        </div>
+        <div class="form-card">
+            <form method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label>동영상 파일 업로드 (자동 얼굴 탐지)</label>
+                    <input type="file" name="file" accept="video/*" required>
+                </div>
+                <button type="submit">작업 시작</button>
+            </form>
+        </div>
+        <a href="/" class="back-link">메인 화면으로 이동</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+#templates/watermark.html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>워터마크 추가</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Video Toolkit</a>
+    </div>
+    <div class="container">
+        <div class="tool-header">
+            <h1>워터마크 추가</h1>
+        </div>
+        <div class="form-card">
+            <form method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label>출력할 텍스트</label>
+                    <input type="text" name="text" value="Sample Watermark" required>
+                </div>
+                <div class="form-group">
+                    <label>동영상 파일 업로드</label>
+                    <input type="file" name="file" accept="video/*" required>
+                </div>
+                <button type="submit">작업 시작</button>
+            </form>
+        </div>
+        <a href="/" class="back-link">메인 화면으로 이동</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+#templates/stabilize.html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>동영상 흔들림 보정</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Video Toolkit</a>
+    </div>
+    <div class="container">
+        <div class="tool-header">
+            <h1>동영상 흔들림 보정</h1>
+        </div>
+        <div class="form-card">
+            <form method="POST" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label>보정 강도</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="smoothing" value="low"> 하</label>
+                        <label><input type="radio" name="smoothing" value="medium" checked> 중</label>
+                        <label><input type="radio" name="smoothing" value="high"> 상</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-group">
+                        <input type="checkbox" name="crop" value="true" checked>
+                        가장자리 채우기 (여백 복제)
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label>동영상 파일 업로드</label>
+                    <input type="file" name="file" accept="video/*" required>
+                </div>
+                <button type="submit">작업 시작</button>
+            </form>
+        </div>
+        <a href="/" class="back-link">메인 화면으로 이동</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+#templates/index.html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>비디오 멀티 툴킷</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="nav">
+        <a href="/">Video Toolkit</a>
+    </div>
+    <div class="hero">
+        <h1>영상 처리 통합 포털</h1>
+        <p>강력하고 간결한 비디오 에디팅 워크플로우</p>
+    </div>
+    <div class="container">
+        <div class="grid">
+            <a href="/stabilize" class="card">
+                <h2>동영상 흔들림 보정</h2>
+                <p>VidStab을 활용한 화면 안정화</p>
+            </a>
+            <a href="/track" class="card">
+                <h2>AI 객체 추적</h2>
+                <p>자동 얼굴 인식 및 추적 알고리즘 적용</p>
+            </a>
+            <a href="/noise" class="card">
+                <h2>오디오 노이즈 캔슬링</h2>
+                <p>배경 소음 제거 및 음성 명료화</p>
+            </a>
+            <a href="/watermark" class="card">
+                <h2>워터마크 추가</h2>
+                <p>커스텀 텍스트 브랜딩 삽입</p>
+            </a>
+            <a href="/gif" class="card">
+                <h2>움짤(GIF) 변환</h2>
+                <p>동영상을 최적화된 GIF 포맷으로 추출</p>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
